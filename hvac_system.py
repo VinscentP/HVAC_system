@@ -23,9 +23,9 @@ dht = DHT.DHT(DHTPin)               #create a DHT class object
 temperature_history = []            #array to store temperature values
 
 
-api_key = "ec9c24fddfbce7da325d0d35cd03245a"
-base_url = "http://api.openweathermap.org/data/2.5/weather?"
-city_name = "Irvine"
+api_key = "your api key"
+base_url = "Open weather map's base url"
+city_name = "Your city location"
 complete_url = base_url + "appid=" + api_key + "&q=" + city_name
 
 
